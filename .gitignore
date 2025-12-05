@@ -9,6 +9,7 @@ ghassen_ben_hmida.pdf
 list.csv
 list1.csv
 *.csv
+!list_example.csv
 
 # Python cache
 __pycache__/
